@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" role="img" aria-labelledby="title">
+  <title id="title">Niveditha, full-stack engineer in Chennai</title>
+  <style>
+    /* FONT */
+    text { font-family: 'Bricolage Grotesque', Georgia, serif; fill: #1d1606; }
+    .name { font-size: 128px; }
+    .role { font-size: 18px; font-weight: 500; }
+
+    .name tspan { font-weight: 700; animation: wave 6s ease-in-out infinite; }
+    .name .b { animation-delay: .2s; }
+    .name .c { animation-delay: .4s; }
+    .name .d { animation-delay: .6s; }
+    .name .e { animation-delay: .8s; }
+    .name .f { animation-delay: 1s; }
+    .name .g { animation-delay: 1.2s; }
+    .name .h { animation-delay: 1.4s; }
+    .name .i { animation-delay: 1.6s; }
+
+    @keyframes wave {
+      0%, 100% { font-weight: 200; }
+      50%      { font-weight: 800; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .name tspan { animation: none; }
+    }
+  </style>
+
+  <rect width="680" height="220" fill="#ffc21a"/>
+  <text class="name" x="32" y="130"><tspan class="a">N</tspan><tspan class="b">i</tspan><tspan class="c">v</tspan><tspan class="d">e</tspan><tspan class="e">d</tspan><tspan class="f">i</tspan><tspan class="g">t</tspan><tspan class="h">h</tspan><tspan class="i">a</tspan></text>
+  <text class="role" x="38" y="184">Full-stack engineer, Chennai. Client brief in, working software out.</text>
+</svg>
