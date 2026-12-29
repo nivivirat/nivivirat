@@ -43,15 +43,15 @@ jobs:
           letters = "".join(sorted(set(words) - set("\r\n\t")))
           css = get(
               "https://fonts.googleapis.com/css2"
-              "?family=Bricolage+Grotesque:wght@200..800&text="
+              "?family=Barlow+Condensed:wght@600&text="
               + urllib.parse.quote(letters)
           ).decode()
 
           font_url = re.search(r"url\((https://[^)]+)\)", css).group(1)
           font = base64.b64encode(get(font_url)).decode()
           face = (
-              "@font-face { font-family: 'Bricolage Grotesque'; "
-              "font-weight: 200 800; "
+              "@font-face { font-family: 'Barlow Condensed'; "
+              "font-weight: 600; "
               f"src: url(data:font/woff2;base64,{font}) format('woff2'); }}"
           )
           pathlib.Path("dist/header.svg").write_text(
