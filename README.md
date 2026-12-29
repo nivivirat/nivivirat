@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/nivivirat/nivivirat/output/header.svg" width="100%" alt="Niveditha. Full-stack engineer, Chennai. Client brief in, working software out." />
+<img src="https://raw.githubusercontent.com/nivivirat/nivivirat/output/header.svg" width="100%" alt="Niveditha. Full-stack engineer, Chennai. Idea in, working software out." />
 
 <p align="center">
   <a href="https://niveditha.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
@@ -8,51 +8,51 @@
 
 ### Hi, I'm Niveditha 👋
 
-I'm a full-stack engineer who works directly with clients. I sit with the people who have the problem, turn their requirements into software, ship it, and stay for the fixes after go-live.
+I'm a full-stack engineer who builds the whole thing: the database, the permissions, the interface, the deployment, and the AI tooling that speeds it all up.
 
-I currently build enterprise and government applications at **Rapid Data Technologies** in Chennai, for clients in India and the UAE.
+I designed, built and run a multi-tenant SaaS that 30 people rely on every working day.
+
+### What I'm good at
+
+- **Full-stack products:** React and TypeScript on the front, PostgreSQL and Supabase behind it, taken from empty repo to production
+- **Secure multi-tenancy:** tenant isolation enforced in the database with Row-Level Security, plus role-based access per module
+- **Performance:** cut database egress by about 60% with smarter caching and targeted indexes
+- **AI tooling:** Claude plugins and MCP integrations that turn written requirements into Figma screens
+- **Low-code, extended with real code:** custom React and TypeScript widgets for Mendix, as a Certified Rapid Developer
 
 ### Things I've built
 
 | Project | What it does | Built with |
 |:--|:--|:--|
 | **MedSoft** | Multi-tenant lab operations SaaS. 30 staff across 4 labs use it daily to track 15,000+ stock packs and 500+ purchase orders a month. | React, TypeScript, Supabase |
-| **KHDA Design Plugin** | Claude plugin that turns business requirement documents into Figma screens, then audits them against the design system. | Claude, Figma MCP, Python |
-| **[ManoLab](https://manolab.in)** | Fast, mobile-first, SEO-optimized website for a diagnostic lab in Chennai. | React, Vite, Tailwind |
+| **BRD-to-Figma Plugin** | Claude plugin that turns requirement documents into Figma screens, then runs design-system audits and a UX review. | Claude, Figma MCP, Python |
+| **[ManoLab](https://manolab.in)** | Mobile-first, SEO-optimized website for a diagnostic lab, with structured data and per-page metadata. | React, Vite, Tailwind |
 
 <details>
 <summary><b>Inside MedSoft: the engineering bits</b></summary>
 <br/>
 
-- **Tenant isolation:** enforced in the database with PostgreSQL Row-Level Security
+- **Tenant isolation:** PostgreSQL Row-Level Security, so each lab only sees its own data
 - **Permissions:** role-based access per lab and per module
-- **Performance:** cut database egress by about 60% with TanStack Query caching and targeted indexes
+- **Caching:** TanStack Query on the client, backed by targeted database indexes
 - **Delivery:** ships as an installable PWA
 
 </details>
-
-### Client work
-
-| Client | What I delivered |
-|:--|:--|
-| **KHDA, Dubai** | Modules across 5 government platforms, including an AI-enhanced suggestion system, CRM and QMS |
-| **Adani Electricity** | Enterprise UI for a field service platform, with separate views for field staff, supervisors and approvers |
-| **Momentum Group, South Africa** | Requisition-to-approval and supplier management workflows |
 
 ### Toolbox
 
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,py,react,tailwind,vite,nodejs,express,supabase,postgres,firebase,figma" alt="TypeScript, JavaScript, Python, React, Tailwind CSS, Vite, Node.js, Express, Supabase, PostgreSQL, Firebase, Figma" />
+    <img src="https://skillicons.dev/icons?i=ts,js,py,react,tailwind,vite,nodejs,express,supabase,postgres,firebase,figma,git,vercel" alt="TypeScript, JavaScript, Python, React, Tailwind CSS, Vite, Node.js, Express, Supabase, PostgreSQL, Firebase, Figma, Git, Vercel" />
   </a>
 </p>
 
-**Also:** Mendix (Certified Rapid Developer), TanStack Query, REST APIs, Claude and MCP tooling
+**Also:** Mendix, SQL, TanStack Query, REST APIs, Edge Functions, PWAs, Claude and MCP
 
 ### Recognition
 
-- 🏆 **Creative Genius Award 2026**, Rapid Data Technologies
-- 🎓 **Best Outgoing Student and Department Topper**, B.E. Computer Science, S. A. Engineering College (CGPA 9.37)
+- 🏆 **Creative Genius Award**, 2026
+- 🎓 **Best Outgoing Student and Department Topper**, B.E. Computer Science (CGPA 9.37)
 
 ### On GitHub
 
@@ -67,5 +67,5 @@ I currently build enterprise and government applications at **Rapid Data Technol
 </picture>
 
 <p align="center">
-  <i>Have a messy problem and no clear spec? That's my favourite kind. <a href="mailto:imniveditha1188@gmail.com">Say hello.</a></i>
+  <i>Got an idea that needs building? <a href="mailto:imniveditha1188@gmail.com">Say hello.</a></i>
 </p>
